@@ -244,9 +244,119 @@
     "name_left": "Brigi",
     "name_right": "Márió",
     "text": "Norbit családi barátként már régóta ismertük, úgyhogy tudtuk, kire bízzuk magunkat. Azt viszont nem sejtettük, hogy még belőlünk is képes lesz egy vállalható esküvői nyitótáncot kihozni. 😄Minden próba jó hangulatban telt, rengeteget nevettünk, és nemcsak a végeredményt, de az egész készülődést imádtuk. Norbi nagyon kreatív, mimdig volt valami jó ötlete, és a koreográfiát teljesen hozzánk, illetve a képességeinkhez igazította. 😅Köszönünk mindent! Folytatjuk az aranylakodalmon. 😄💃🕺",
-    "venue": "<a target='_blank' href='https://www.facebook.com/piciszivem.hu</a>",
+    "venue": "<a target='_blank' href='https://www.facebook.com/piciszivem.hu'>Piciszívem</a>",
     "photo_credit": "<a href='https://www.connordelano.com/' target='_blank'>Connor Delano Wedding Photography</a>",
     "image": "images/gallery/Brigi-Mario.jpg",
     "tags": ["#myfreinds","#buszkeseg", "#piciszivem", "#fndwedding"]
+  },
+  {
+    "id": 26,
+    "name_left": "Reni",
+    "name_right": "Ákos",
+    "text": "Szerettük volna nagyon megköszönni, hogy ilyen szuperül felkészítettél minket az első táncunkra! Minden pontosan úgy sikerült a nagy napon, ahogy elterveztük, az első lépéstől az utolsóig. A zene és a koreográfia is abszolút megteremtette azt az élményt, amit szerettünk volna átélni, és amit a vendégeknek is át akartunk adni. Hatalmas sikere volt!",
+    "venue": "<a target='_blank' href='https://hilltopborbirtok.hu/eskuvo/'>Hilltop Borbirtok & Étterem</a>",
+    "photo_credit": "<a href='https://rpweddings.hu/' target='_blank'>RP Weddings</a>",
+    "image": "images/gallery/Reni-Akos.jpeg",
+    "tags": ["#eskuvoitanc","#nyitotanc", "#sikersztori"]
+  },
+  {
+    "id": 27,
+    "name_left": "Laura",
+    "name_right": "Ádám",
+    "text": "A férjem gyerekkori élmény miatt nem szeret táncolni, ezért az elején eléggé tartottunk az egésztől, hogy lesznek a táncórák, milyen zenére táncolunk, hogy fog összeállni a koreográfia. Norbival már az első beszélgetés nagyon fesztelen, jókedvű hangulatban telt és bizakodásra adott okot, hogy talán ebből még összejöhet valami. Az első órán baromi jól éreztük magunkat, ami különösen fontos volt, hiszen táncolni tanulni (és általában mindent) úgy érdemes, hogy közben élvezed is. A férjemnél ez a poénkodós hangulat nagyon sokat segített, rengeteget nevettünk, nagyon megvolt hármunk között a kémia. Norbi rugalmasan kezelte az ötleteinket és türelmes volt, mikor nehezebben ment valami gyakorlat, mindig megmutatta mit hogy csináljunk, hiszen tudta nem vagyunk profi táncosok. Az esküvőn nagyon jól sikerült a nyitó táncunk, de visszagondolva a táncórák adtak egy olyan jó élményt mindkettőnknek, amiért nagyon hálásak vagyunk Norbinak. Nagyon köszönjük ezúton és mindenkinek csak ajánlani tudjuk!!🙂",
+    "venue": "<a target='_blank' href='https://eventshill.hu/'>Eventshill</a>",
+    "photo_credit": "<a href='https://www.minyagergo.hu/' target='_blank'>Minya Weddings</a>",
+    "image": "images/gallery/Laura-Adam.webp",
+    "tags": ["#eskuvoitanc","#nyitotanc", "#eventshill"]
+  },
+  {
+    "id": 28,
+    "name_left": "Otília",
+    "name_right": "Amarildo",
+    "text": "Igaz, hogy Norbival csak néhány ‘megerôsítô’, gyakorló óránk volt, ahol már egy majdnem kèsz koreográfiát finomítottunk, de ezeken az óràkon is nagyon jól átjött a laza szemelyisège, illetve, hogy szuper, látványos, de abszolút megtanulható elemek vannak a tarsolyában. 😊 szívesen gondolunk vissza a közös munkára",
+    "venue": "<a target='_blank' href='https://eprespark.hu/'>Eprespark Hotel, Étterem és Rendezvényház</a>",
+    "photo_credit": "",
+    "image": "images/gallery/Otilia-Amarildo2.jpeg",
+    "tags": ["#eskuvoitanc","#nyitotanc", "#eskuvoiszezon"]
+  },
+  {
+    "id": 29,
+    "name_left": "Viki",
+    "name_right": "Geri",
+    "text": "Norbira azért írtam rá, mert azt olvastam, hogy nagyon jó hangulatban telnek nála az órák. Már az első üzenetén percekig nevettem, úgyhogy biztos voltam benne, hogy ő lesz a tánctanárunk. Nem is csalódtunk: az esküvő előtti stresszes hónapokban a táncórák jelentették nekünk a kikapcsolódást, soha nem feszengtünk, csak rengeteget nevettünk. Segített a zene kiválasztásában és megvágásában, minden agyament ötletünkre igent mondott, és tökéletesen összerakta az egész koreót. A táncunk hatalmas meglepetés volt az esküvőn, mindenki imádta. Csak azt sajnáljuk, hogy az esküvő után már nincsenek közös táncóráink!",
+    "venue": "<a target='_blank' href='https://pandorapalace.ro/'>Pandora Palace</a>",
+    "photo_credit": "<a href='https://www.facebook.com/fototiejan' target='_blank'>Tiejan Foto & Video</a>",
+    "image": "images/gallery/Viki-Geri.jpg",
+    "tags": ["#wedding2026","#summerwedding", "#fndwedding"]
+  },
+  {
+    "id": 30,
+    "name_left": "Viki",
+    "name_right": "Máté",
+    "text": "Norbi egy szuper rugalmas, nagyon alkalmazkodó és kreatív tánctanár. Imádtuk az összes közös gyakorlást vele! Nagyon szuper táncot tanított be nekünk, ami nagyon illett hozzánk és ráadásul mindenkinek tetszett a násznépből!",
+    "venue": "<a target='_blank' href='https://deakudvarhaz.com/'>Deák Udvarház</a>",
+    "photo_credit": "",
+    "image": "images/gallery/Viki-Mate.jpg",
+    "tags": ["#Eskuvoitancoktatas","#stresszmentesnyitotanc", "#fndwedding"]
+  },
+  {
+    "id": 31,
+    "name_left": "Zsuzsi",
+    "name_right": "Nándi",
+    "text": "Köszönjük szépen, hogy megvalósítottad az álmunkat ezzel a tánccal! Minden percét élveztük és külön köszönet azért,  hogy nem csak kettőnknek hanem a gyermekeinknek is vállaltad a tánc betanítását! Felejthetettlen élményt kaptunk Tőled!❤️",
+    "venue": "<a target='_blank' href='https://www.facebook.com/halmaihaz'>Gólyafészek Rendezvényház</a>",
+    "photo_credit": "<a href='https://www.facebook.com/GGFotoStudio' target='_blank'>G&G FotoStudio</a>",
+    "image": "images/gallery/Zsuzsi-Nándi.jpg",
+    "tags": ["#eskuvo2026","#együttcsalád", "#fndwedding"]
+  },
+  {
+    "id": 32,
+    "name_left": "Lúcia",
+    "name_right": "Olivér",
+    "text": "Norbit szívből ajánljuk mindenkinek! ❤️ Nagyon kedves, jó humorú srác, akivel öröm volt együtt táncolni és próbálni. Mindig felkészülten érkezett, még többféle emelős verzióval is készült arra az esetre, ha nem lenne elég hosszú a karom. 😂 A jó hangulat mellett némi fahéjas különlegességgel is készült nekünk.😄Az esküvői tánc betanulása számunkra sokkal több volt, mint egy újabb kipipálandó feladat az esküvőszervezés során. A próbák igazi kikapcsolódást, sok nevetést, néha pedig egy-egy terápiás alkalmat is jelentettek a szervezés nehézségei és a kisebb párkapcsolati összezördülések közepette. Nagyon örülünk, hogy Norbit választottuk, és hogy a közös munka nemcsak egy szuper tánccal, hanem rengeteg jó élménnyel is gazdagított minket! Köszönjük, Norbi, ha ismét választanunk kellene is biztosan Téged választanánk! ❤️",
+    "venue": "<a target='_blank' href='https://www.taklerkuria.hu/index.php'>Takler Kúria</a>",
+    "photo_credit": "",
+    "image": "images/gallery/Lucia-Oliver1.jpg",
+    "tags": ["#Eskuvoitancoktatas","#weddingdance", "#fndwedding"]
+  },
+  {
+    "id": 33,
+    "name_left": "Bia",
+    "name_right": "Ádám",
+    "text": "Szeretettel ajánljuk Norbit mindenkinek, aki esküvői tánctanárt keres! ❤️ Norbi tanította be nekünk az esküvői nyitótáncunkat, valamint a meglepetés fiú-lány táncot is, és egyszerűen nem is választhattunk volna nála jobbat! A táncórák a hetünk fénypontjai voltak, mindig nagyon jó hangulatban teltek, rengeteget nevettünk, és minden alkalommal élveztük az együtt töltött időt. Norbit a közös munka során nemcsak szakmailag, hanem emberileg is nagyon megszerettük. Hihetetlenül lelkiismeretesen állt hozzánk, türelmes volt, és mindig igyekezett hozzánk igazodni, ráadásul szinte mindig talált időt ránk. Érezhető volt, hogy szívvel-lélekkel csinálja, amit csinál, és tényleg fontos neki, hogy elégedetten álljunk majd a táncparkettre a nagy napon. A sok közös gyakorlásnak meg is lett az eredménye: mind három tánc osztatlan sikert aratott az esküvőn, mi pedig fantasztikus élményekkel gazdagodtunk. 🥰 Norbi, nagyon köszönjük neked a sok nevetést, a türelmedet, a lelkiismeretes munkádat és azt, hogy ennyire emlékezetessé tetted számunkra a felkészülést! Szívből ajánlunk mindenkinek, és biztosan örökre mosolyogva fogunk visszagondolni ezekre a táncórákra! ❤️💃🕺",
+    "venue": "<a target='_blank' href='https://csillagfenybar.hu/'>Csillagfény Bár</a>",
+    "photo_credit": "<a href='https://www.facebook.com/szkaroly' target='_blank'>Szatmári Károly</a>",
+    "image": "images/gallery/Bia-Adam.jpg",
+    "tags": ["#weddingdance","#weddinginspiration", "#fndwedding"]
+  },
+  {
+    "id": 34,
+    "name_left": "Patrícia",
+    "name_right": "Benji",
+    "text": "Norbival az első perctől kezdve megvolt az összhang. Az órák dinamikusak voltak és szuper hangulatban teltek. Norbi profizmusa és rugalmassága által csodálatos táncunk volt, ami tökéletessé varázsolta az estét. Köszönjük Neked!",
+    "venue": "<a target='_blank' href='https://eskuvo.logato.hu/'>Logató</a>",
+    "photo_credit": "",
+    "image": "images/gallery/Patricia-Benji2.jpg",
+    "tags": ["#esküvő","#wedding2026", "#fndwedding"]
+  },
+  {
+    "id": 35,
+    "name_left": "Zita",
+    "name_right": "Zoli",
+    "text": "Nagyon korrekt Norbi, rugalmas mind helyszín mind idő tekintetében. Brutál jól tanít, 4 alkalomból egy tuti koreót összeraktunk az esküvőnkre! Erősen ajánlom😊",
+    "venue": "<a target='_blank' href='https://hernyak.hu/pages/eskuvo'>Etyek Hernyák</a>",
+    "photo_credit": "<a href='https://www.slennerphoto.com/' target='_blank'>Slenner Photography</a>",
+    "image": "images/gallery/Zita-Zoli.jpg",
+    "tags": ["#openingdance","#friends", "#fndwedding"]
+  },
+  {
+    "id": 36,
+    "name_left": "Erika",
+    "name_right": "Zsolt",
+    "text": "Szeretnénk szívből megköszönni neked, hogy megtanítottad nekünk az esküvői táncunkat! Amikor felkértünk, még tele voltunk bizonytalansággal, hiszen egyikünk sem mondhatja magáról, hogy igazán táncos lábú lenne.Mégis szerettünk volna valami különlegeset, egy olyan emlékezetes pillanatot, ami örökre szép emlék marad számunkra. A próbák azonban mindig nagyon jó hangulatban teltek,sokat nevettünk, tanultunk, és a sok gyakorlásnak köszönhetően egyre inkább elhittük, hogy igenis menni fog ez nekünk! Köszönjük a türelmedet, a biztatásodat!🥰",
+    "venue": "<a target='_blank' href='https://biczocsarda.hu/content/eskuvo/'>Biczó Birtok</a>",
+    "photo_credit": "",
+    "image": "images/gallery/Erika-Zsolt.jpg",
+    "tags": ["#openingdance","#friends", "#fndwedding"]
   }
 ]
